@@ -14,6 +14,7 @@ PACKAGES = ' \
 EARLY_SS_INIT ?= "init-mss"
 EARLY_SS_INIT:waipio ?= ""
 EARLY_SS_INIT:vienna ?= ""
+EARLY_SS_INIT:sun ?= ""
 
 
 # Don't install reboot-daemon for user builds.
